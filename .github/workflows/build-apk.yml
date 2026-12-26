@@ -1,3 +1,4 @@
+
 name: Build Kochava APK
 
 on:
@@ -19,7 +20,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q kochava_android_project_v2_4.zip -d source
+        run: unzip -q kochava_android_project_v2_8_final.zip -d source
 
       - name: Build APK
         run: |
